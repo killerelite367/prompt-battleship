@@ -9,6 +9,8 @@ shows which prompting strategy actually plays better.
 
 Mini project for NVIDIA DLI's *Building LLM Applications with Prompt Engineering*.
 
+**Live app:** https://prompt-battleship-ai.streamlit.app
+
 ## What you see
 
 - Both enemy grids, updated shot by shot: misses, hits, sunk ships, and the latest shot outlined.
