@@ -1,0 +1,5 @@
+streamlit>=1.40
+langchain-core>=0.3
+langchain-nvidia-ai-endpoints>=0.3
+pydantic>=2.0
+python-dotenv>=1.0

@@ -1,0 +1,12 @@
+# Design system: "Dark Mode (OLED)" style from the ui-ux-pro-max skill,
+# with its "Gaming Bold" font pairing (Russo One + Chakra Petch).
+[theme]
+base = "dark"
+primaryColor = "#22C55E"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1B2336"
+textColor = "#F8FAFC"
+borderColor = "#334155"
+baseRadius = "8px"
+font = "Chakra Petch:https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Russo One:https://fonts.googleapis.com/css2?family=Russo+One&display=swap, sans-serif"
